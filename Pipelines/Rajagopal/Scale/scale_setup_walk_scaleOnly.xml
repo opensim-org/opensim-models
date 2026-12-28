@@ -8,7 +8,7 @@
 		<!--Age of the subject in years.  For informational purposes only (not used by scaling).-->
 		<age>31</age>
 		<!--Notes for the subject.-->
-		<notes>Unassigned</notes>
+		<notes></notes>
 		<!--Specifies the name of the unscaled model (.osim) and the marker set.-->
 		<GenericModelMaker>
 			<!--Model file (.osim) for the unscaled model.-->
@@ -346,7 +346,7 @@
 			<!--Flag (true or false) indicating whether or not to preserve relative mass between segments.-->
 			<preserve_mass_distribution>true</preserve_mass_distribution>
 			<!--Name of OpenSim model file (.osim) to write when done scaling.-->
-			<output_model_file>Unassigned</output_model_file>
+			<output_model_file></output_model_file>
 			<!--Name of file to write containing the scale factors that were applied to the unscaled model (optional).-->
 			<output_scale_file>scaleSet_applied_walk.xml</output_scale_file>
 		</ModelScaler>

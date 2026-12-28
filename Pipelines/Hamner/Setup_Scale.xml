@@ -15,11 +15,11 @@
 		<!--Specifies the name of the unscaled model (.osim) and the marker set.-->
 		<GenericModelMaker name="">
 			<!--Model file (.osim) for the unscaled model.-->
-			<model_file> Unassigned </model_file>
+			<model_file></model_file>
 			<!--Set of model markers used to scale the model. Scaling is done based on
 		    distances between model markers compared to the same distances between
 		    the corresponding experimental markers.-->
-			<marker_set_file> Unassigned </marker_set_file>
+			<marker_set_file></marker_set_file>
 		</GenericModelMaker>
 		<!--Specifies parameters for scaling the model.-->
 		<ModelScaler name="">
@@ -39,12 +39,6 @@
 			<!--Flag (true or false) indicating whether or not to preserve relative
 		    mass between segments.-->
 			<preserve_mass_distribution> true </preserve_mass_distribution>
-			<!--Name of SIMM joint file to write when done scaling. If not specified,
-		    a file will not be written.-->
-			<output_joint_file> Unassigned </output_joint_file>
-			<!--Name of SIMM muscle file to write when done scaling. If not specified,
-		    a file will not be written.-->
-			<output_muscle_file> Unassigned </output_muscle_file>
 			<!--Name of OpenSim model file (.osim) to write when done scaling.-->
 			<output_model_file> subject02_scaled.osim </output_model_file>
 			<!--Name of file to write containing the scale factors that were applied
@@ -399,15 +393,9 @@
 		    coordinates, the IK solution will try to match not only the marker
 		    positions, but also the coordinates in this file. Least-squared error
 		    is used to solve the IK problem.-->
-			<coordinate_file> Unassigned </coordinate_file>
+			<coordinate_file></coordinate_file>
 			<!--Time range over which the marker positions are averaged.-->
 			<time_range>       0.50000000       4.50000000 </time_range>
-			<!--Name of the new SIMM Joint file (.jnt) after scaling and marker
-		    placement (optional).-->
-			<output_joint_file> Unassigned </output_joint_file>
-			<!--Name of the SIMM muscle file (.msl) after scaling and marker placement
-		    (optional).-->
-			<output_muscle_file> Unassigned </output_muscle_file>
 			<!--Name of the motion file (.mot) written after marker relocation
 		    (optional).-->
 			<output_motion_file>  </output_motion_file>
@@ -415,7 +403,7 @@
 			<output_model_file> subject02_registered.osim </output_model_file>
 			<!--Output marker set containing the new marker locations after markers
 		    have been placed.-->
-			<output_marker_file> Unassigned </output_marker_file>
+			<output_marker_file></output_marker_file>
 			<!--Maximum amount of movement allowed in marker data when averaging
 		    frames of the static trial. A negative value means there is not limit.-->
 			<max_marker_movement>      -1.00000000 </max_marker_movement>
