@@ -22,6 +22,8 @@ install(DIRECTORY Tutorials/Inverese_Kinematics_with_IMUs/
 
 install(DIRECTORY Tutorials/Computed_Muscle_Control/
         DESTINATION Models/Arm26)
+install(FILES Tutorials/Computed_Muscle_Control/ComputedMuscleControl/arm26_ControlConstraints.xml
+        DESTINATION Models/Arm26/OutputReference/ComputedMuscleControl)
 
 install(FILES Models/BouncingBlock/bouncing_block.osim
               Models/BouncingBlock/bouncing_block_weak_spring.osim
