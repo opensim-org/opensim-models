@@ -29,9 +29,16 @@ import java.util.ArrayList as ArrayList
 import javax.swing.JButton as JButton
 import javax.swing.JTextField as JTextField
 
-# Get the Resource Directory path and specify the soccerkick resources dir
-workDir = getResourcesDir()+"/Models/SoccerKick"
+# OpenSim supplies the resource path and GUI functions to its script console.
+try:
+    getResourcesDir
+except NameError:
+    raise RuntimeError(
+        "Open SoccerKickingModel.osim in the OpenSim application, then run "
+        "SoccerDemoWithReset.py from the Scripts menu."
+    )
 
+workDir = getResourcesDir() + "/Models/SoccerKick"
 m = getCurrentModel()
 # Hide simulation toolbar so users run thru the custom GUI only
 setSimulationToolBarVisibility(0)
@@ -68,8 +75,8 @@ def getSpeed(event):
     j = z.get(1)
     for i in range (z.getSize()):
         h = z.get(i)
-	if h>j:
-	    j=h
+        if h > j:
+            j = h
     ballspeed.setText(str(j))
     panel.validate()
 
